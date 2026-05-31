@@ -1,0 +1,58 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vantasix - Roster</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="clan-body">
+
+    <div class="dashboard">
+        <header>
+            <div class="clan-title">
+                <h1>VANTASIX DATABASE</h1>
+                <span>OPERATIVE DATABASE</span>
+            </div>
+            <button onclick="logout()" class="btn-logout">TERMINATE</button>
+        </header>
+
+        <!-- Admin Panel to Add Members -->
+        <div class="admin-panel">
+            <h2>// ADD NEW OPERATIVE</h2>
+            <div class="form-row">
+                <input type="text" id="newName" placeholder="Gamertag">
+                <select id="newRank">
+                    <option value="Clan Ma  ster">Clan Master</option>
+                    <option value="Clan Vice Master">Clan Vice Master</option>
+                    <option value="Admin">Admin</option>
+                    <option value="Member">Member</option>
+
+                </select>
+                <input type="number" id="newAge" placeholder="Age">
+                <input type="text" id="newRole" placeholder="Main Role (e.g. Sniper)">
+                <button onclick="addMember()" class="btn-add">ENLIST</button>
+            </div>
+        </div>
+
+        <!-- The Roster Table -->
+        <table class="roster-table">
+            <thead>
+                <tr>
+                    <th>OPERATIVE</th>
+                    <th>RANK</th>
+                    <th>AGE</th>
+                    <h2>CLASS/ROLE</h2>
+                    <th>ACTION</th>
+                </tr>
+            </thead>
+            <tbody id="rosterList">
+                <!-- Data inserted here by JS -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

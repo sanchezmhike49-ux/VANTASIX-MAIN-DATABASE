@@ -1,0 +1,171 @@
+:root {
+    --bg-color: #050505;
+    --text-color: #ffffff;
+    --accent: #333333;
+    --border: #444444;
+    --highlight: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    height: 100vh;
+}
+
+/* --- Login Styles --- */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+}
+
+.login-container {
+    background: rgba(20, 20, 20, 0.9);
+    padding: 40px;
+    border: 1px solid var(--border);
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+    text-align: center;
+}
+
+.login-container h1 {
+    letter-spacing: 5px;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.login-container p {
+    color: #888;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    background: #000;
+    border: 1px solid #333;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: white;
+    background: #111;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    background: white;
+    color: black;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #ccc;
+}
+
+/* --- Clan Dashboard Styles --- */
+.dashboard {
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid white;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.clan-title h1 {
+    font-size: 2rem;
+}
+
+.clan-title span {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.btn-logout {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.admin-panel {
+    background: #111;
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-add {
+    background: white;
+    color: black;
+    border: none;
+    padding: 0 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.roster-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.roster-table th, .roster-table td {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 1px solid #333;
+}
+
+.roster-table th {
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.delete-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #aa0000;
+}
